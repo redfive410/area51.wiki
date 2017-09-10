@@ -8,7 +8,7 @@
 |Pi0||$10|1
 |PXFMini||$90|1
 |PXFMini Power Module||$40|1
-|RC Radio and Receiver PPM-SUM|||   
+|RC Radio and Receiver PPM-SUM|https://www.amazon.com/gp/product/B01EZJBTAG||   
 
 ```
 diskutil list
