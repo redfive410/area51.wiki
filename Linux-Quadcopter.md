@@ -1,3 +1,10 @@
+### References
+
+http://ardupilot.org/copter/docs/what-is-a-multicopter-and-how-does-it-work.html
+
+
+### Parts List
+
  | Part | SKU | Price|Quantity|
 |------|-----|------|---------|
 |HobbyKing FPV250 V4 Green Ghost Edition LED Night Flyer FPV Drone (Green) (Kit)|366000034-0|$12.00|1
@@ -10,6 +17,7 @@
 |PXFMini Power Module||$40|1
 |RC Radio and Receiver PPM-SUM https://www.amazon.com/gp/product/B01EZJBTAG|||   
 
+### Burning disk image 
 ```
 diskutil list
 diskutil unmountDisk /dev/disk2
