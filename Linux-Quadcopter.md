@@ -6,3 +6,13 @@
 |Quanum BE1806-2300kv Race Edition Brushless Motor 3~4S (CCW)|9206000118-0|$6.99| 2
 |Quanum BE1806-2300kv Race Edition Brushless Motor 3~4S (CW)|9206000117-0|$6.99| 2
    
+
+```
+diskutil list
+diskutil unmountDisk /dev/disk2
+
+sudo dd if=PXFmini-RasperryPiZeroW-29-04-2017.img of=/dev/disk2 bs=1m
+
+Use Control-T to check progress
+
+```
