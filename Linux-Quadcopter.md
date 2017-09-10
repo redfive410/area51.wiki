@@ -26,5 +26,6 @@ diskutil unmountDisk /dev/disk2
 sudo dd if=PXFmini-RasperryPiZeroW-29-04-2017.img of=/dev/disk2 bs=1m
 Use Control-T to check progress
 
+diskutil eject /dev/disk2
 
 ```
