@@ -2,6 +2,7 @@
 
 http://ardupilot.org/copter/docs/what-is-a-multicopter-and-how-does-it-work.html
 
+Flysky FS-I6S Intro: https://www.youtube.com/watch?v=K2pPVRTQgi0
 
 ### Parts List
 
