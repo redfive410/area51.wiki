@@ -14,9 +14,9 @@
 |Quanum BE1806-2300kv Race Edition Brushless Motor 3~4S (CCW)|9206000118-0|$6.99| 2
 |Quanum BE1806-2300kv Race Edition Brushless Motor 3~4S (CW)|9206000117-0|$6.99| 2
 |Pi0||$10|1
-|PXFMini||$90|1
-|PXFMini Power Module||$40|1
-|RC Radio and Receiver PPM-SUM https://www.amazon.com/gp/product/B01EZJBTAG|||   
+|PXFMini||69€|1
+|PXFMini Power Module||30€|1
+|RC Radio and Receiver PPM-SUM https://www.amazon.com/gp/product/B01EZJBTAG||$60|   
 
 ### Burning disk image 
 ```
