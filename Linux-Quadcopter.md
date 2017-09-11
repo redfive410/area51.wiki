@@ -1,7 +1,7 @@
 ### References
 
-http://ardupilot.org/copter/docs/what-is-a-multicopter-and-how-does-it-work.html
-
+Quadcopter 101: http://ardupilot.org/copter/docs/what-is-a-multicopter-and-how-does-it-work.html
+Common Power Module: http://ardupilot.org/copter/docs/common-3dr-power-module.html
 Flysky FS-I6S Intro: https://www.youtube.com/watch?v=K2pPVRTQgi0
 
 ### Parts List
