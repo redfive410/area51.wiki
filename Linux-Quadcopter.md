@@ -6,7 +6,7 @@
 
 ### Parts List
 
- | Part | SKU | Price|Quantity|
+| Part | SKU | Price | Qty |
 |------|-----|------|---------|
 |HobbyKing FPV250 V4 Green Ghost Edition LED Night Flyer FPV Drone (Green) (Kit)|366000034-0|$12.00|1
 |Afro 12A UltraLite Multi-Rotor ESC V3 W/BEC (SimonK Firmware)|9192000139-0|$9.99|4
