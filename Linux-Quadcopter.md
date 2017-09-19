@@ -32,3 +32,30 @@ Use Control-T to check progress
 diskutil eject /dev/disk2
 
 ```
+### GPIO Test
+```
+sudo apt-get install pigpio
+sudo pigpiod
+
+wget abyz.co.uk/rpi/pigpio/code/gpiotest.zip
+unzip gpiotest.zip
+```
+Run the gpiotest diagnostic
+```
+pi@erle-brain-2 ~ $ ./gpiotest 
+This program checks the Pi's (user) gpios.
+
+The program reads and writes all the gpios.  Make sure NOTHING
+is connected to the gpios during this test.
+
+The program uses the pigpio daemon which must be running.
+
+To start the daemon use the command sudo pigpiod.
+
+Press the ENTER key to continue or ctrl-C to abort...
+
+Testing...
+Skipped non-user gpios: 0 1 28 29 30 31 
+Tested user gpios: 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 
+Failed user gpios: None
+```
