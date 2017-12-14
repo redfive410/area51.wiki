@@ -9,17 +9,17 @@
 
 ### Parts List
 
-| Part | SKU | Price | Qty |
+| SKU | Part | Price | Qty |
 |---|---|---|---|
-|HobbyKing FPV250 V4 Green Ghost Edition LED Night Flyer FPV Drone (Green) (Kit)|`366000034-0`|$12.00|1
-|Afro 12A UltraLite Multi-Rotor ESC V3 W/BEC (SimonK Firmware)|`9192000139-0`|$9.99|4
-|Turnigy 1000mAh 3S 20C Lipo Pack|`T1000.3S.20`|$5.93| 1
-|Quanum BE1806-2300kv Race Edition Brushless Motor 3~4S (CCW)|`9206000118-0`|$6.99| 2
-|Quanum BE1806-2300kv Race Edition Brushless Motor 3~4S (CW)|`9206000117-0`|$6.99| 2
-|Pi0||$10|1
-|PXFMini||€69|1
-|PXFMini Power Module||€30|1
-|RC Radio and Receiver PPM-SUM https://www.amazon.com/gp/product/B01EZJBTAG||$60|   
+|366000034-0|HobbyKing FPV250 V4 Green Ghost Edition LED Night Flyer FPV Drone (Green) (Kit)|$12.00|1
+|9192000139-0|Afro 12A UltraLite Multi-Rotor ESC V3 W/BEC (SimonK Firmware)|$9.99|4
+|T1000.3S.20|Turnigy 1000mAh 3S 20C Lipo Pack|$5.93| 1
+|9206000118-0|Quanum BE1806-2300kv Race Edition Brushless Motor 3~4S (CCW)|$6.99| 2
+|9206000117-0|Quanum BE1806-2300kv Race Edition Brushless Motor 3~4S (CW)|$6.99| 2
+||Pi0|$10|1
+||PXFMini|€69|1
+||PXFMini Power Module|€30|1
+||RC Radio and Receiver PPM-SUM https://www.amazon.com/gp/product/B01EZJBTAG|$60|   
 
 ### Burning disk image 
 ```
