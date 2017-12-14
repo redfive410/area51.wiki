@@ -21,7 +21,8 @@
 |PXFMini Power Module|€30|1
 |RC Radio and Receiver PPM-SUM https://www.amazon.com/gp/product/B01EZJBTAG|$60|   
 
-### Burning disk image 
+### Burning disk image
+http://docs.erlerobotics.com/brains/os_images/flashing_os_images/macos
 ```
 diskutil list
 diskutil unmountDisk /dev/disk2
