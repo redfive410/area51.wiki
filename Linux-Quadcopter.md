@@ -31,8 +31,10 @@ sudo dd if=PXFmini-RasperryPiZeroW-29-04-2017.img of=/dev/disk2 bs=1m
 Use Control-T to check progress
 
 diskutil eject /dev/disk2
-
 ```
+### Installing Arudpilot
+http://docs.erlerobotics.com/brains/erle-brain-3/sofware/apm
+
 ### GPIO Test
 ```
 sudo apt-get install pigpio
